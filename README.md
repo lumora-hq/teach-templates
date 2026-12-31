@@ -66,8 +66,8 @@ the page, so the eraser leaves them alone.
 
 ## Add one
 
-Make a page in Teach, save it as a template, and send it here. [How to add a template](CONTRIBUTING.md)
-says what is needed.
+Make a page in Teach, save it as a template, and send it here. [How to design a template](DESIGNING.md)
+helps you make a good one, and [How to add a template](CONTRIBUTING.md) says what is needed.
 
 ## What is in this repository
 

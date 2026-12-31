@@ -1,5 +1,8 @@
 # How to add a template
 
+Not drawn it yet? [How to design a template](DESIGNING.md) has the sizes, the colours and what makes one
+work in front of a room.
+
 1. **Make a page in Teach** that would help someone else teach. Leave plenty of room to write.
 2. **Save it as a template**: More, then Page, then Save as Template. This leaves behind your notes and
    anything you erased.
