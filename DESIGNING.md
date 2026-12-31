@@ -21,11 +21,14 @@ Leave out what you skipped.
 | For | The room's screen | Printing, or filling in by hand |
 | Size, in points | 1280 × 720 | 595 × 842, which is A4 |
 | Margin | About 60 | 40 |
-| Title | 28 to 38 | 30 |
-| Labels | 24 to 34, and never below 22 | 13 to 16 |
+| Title | 28, 32 or 36 | 28 or 32 |
+| Labels | 24, 28 or 32, and never smaller | 16 |
 | Lines to write on | 64 or more apart | 29 to 44 apart |
 
 Choose widescreen unless the page is meant for paper.
+
+The text sizes are ones you can choose in Teach, which goes up and down in steps: 12, 16, 20, 24, 28, 32,
+36, 43 and on.
 
 ## Leave room for the pen
 
@@ -53,6 +56,8 @@ Teach's pen starts out black on light paper and white on a blackboard. **Every p
 that pen:** light on light paper, dark on a blackboard. A filled shape that breaks this rule is for a
 label, not for writing.
 
+### For the art
+
 These are the colours of the first fifteen. You do not have to use them, but they work together. The
 number is the contrast with the background, and **words need at least 4.5**.
 
@@ -72,6 +77,19 @@ number is the contrast with the background, and **words need at least 4.5**.
 - **Do not let colour carry the meaning alone.** Some people cannot tell red from green, and a projector
   can wash both out. Add a word, a number or a shape.
 
+### For the words
+
+Words typed in Teach can be one of its six colours: Ink, Violet, Blue, Green, Red or Gold. Teach makes them
+lighter on a blackboard, where all six can be read. On light paper:
+
+| Behind the words | Colours that can be read |
+|---|---|
+| White | All but Gold |
+| Pale blue `#d3e3fc` | Ink, Violet or Blue |
+| Yellow `#ffd23c` | Ink. Violet only just |
+
+If in doubt, use Ink.
+
 ## Draw simply
 
 - Use flat shapes and thick lines. On a widescreen page, outlines are 3 to 9 points wide.
@@ -90,10 +108,13 @@ number is the contrast with the background, and **words need at least 4.5**.
 
 1. In a drawing or slides app, make a page of one of the sizes above. Draw everything but the words.
 2. Export that one page as a PDF. A PDF stays sharp when someone zooms in, and a picture does not.
-3. In Teach's library, choose **A PDF or Picture**, then your file.
+3. In Teach's library, choose **A PDF or Picture**, then your file. If you have no notebooks yet, the button
+   is called **Add a PDF**.
 4. **If the art is dark, turn on More › Page › Blackboard.** Teach chooses the pen's colour from the
    paper, not from the art, so without this the pen is black on black.
-5. Type the words with **Add › Text**, and set their size, weight and colour.
+5. Type the words with **Add › Text**. Each piece of text starts large and as wide as the page, on top of
+   your art. Use the small and large **A** to set its size, drag its ends in to make it narrower, then drag
+   it into place.
 6. Choose **More › Page › Save as Template**.
 
 If all you need is typed words on plain, ruled, grid or dotted paper, skip the first four steps.
@@ -103,7 +124,8 @@ beside it saves them.
 
 ## Try it before you send it
 
-- [ ] **Add a page from it and fill it in,** at the speed you teach.
+- [ ] **Add a page from it and fill it in,** at the speed you teach. Without an Apple Pencil, first turn on
+      More › View and Drawing › Draw with Finger, or your finger turns the page.
 - [ ] **Erase something.** Only your writing should go.
 - [ ] **Stand at the back of the room** with it on the screen. Without a room, make it as small as a
       playing card on your screen: you should still be able to read every label.
