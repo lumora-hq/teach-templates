@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "pointLayout": [
+    "x",
+    "y",
+    "timeOffset",
+    "width",
+    "height",
+    "opacity",
+    "force",
+    "azimuth",
+    "altitude",
+    "secondaryScale"
+  ],
+  "removedStrokes": [],
+  "strokes": []
+}

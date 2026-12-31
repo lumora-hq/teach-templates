@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "1b09b43c-5594-5b3e-9704-82599fa66a0d",
+  "pages": [
+    {
+      "id": "f269e143-6668-5353-a284-f5502def76b5",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Then and Now",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

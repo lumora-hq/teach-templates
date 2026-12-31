@@ -1,0 +1,125 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "86a2e48a-2262-5ad0-bd2e-d49dd0ac13b5",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "6dbb237bb960a0cf9c07015fba49a309980305c928084bb181e03f33b775333f.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        52,
+        540,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "da00f409-263d-575f-a21b-ed83d5817221",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 30,
+        "string": "In Hebrew or Greek",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        676,
+        52,
+        540,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "6d78cc13-0a97-55d2-a5d5-6af67c8e9333",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "trailing",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 30,
+        "string": "What it means",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        632,
+        540,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "93087cdd-a96f-532a-bdda-f1dc5163efaa",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 30,
+        "string": "Where else it is used",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        676,
+        632,
+        540,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "0e8cfd43-97bc-576b-a5dd-57e35dfd53f3",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "trailing",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 30,
+        "string": "In my own words",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

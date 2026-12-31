@@ -1,0 +1,200 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "16f7fb8a-3709-558a-96cb-c4bd65eab749",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "021ae77f0285c7aef2a24682ec2ba0f4fbe04d9b27e57f99c9b91ab5d36aa7d7.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        76,
+        70,
+        320,
+        30
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "138b9d6d-e790-58c3-8f26-115d950129f0",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1137,
+          0.3725,
+          0.8196,
+          1
+        ],
+        "size": 25,
+        "string": "Law and history",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        76,
+        282,
+        320,
+        30
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "786b9d85-2ab6-5c35-939a-bad9aa533a2f",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1137,
+          0.3725,
+          0.8196,
+          1
+        ],
+        "size": 25,
+        "string": "Psalms and wisdom",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        76,
+        494,
+        320,
+        30
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "b6822308-e122-5342-b472-12a2b08eaa53",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1137,
+          0.3725,
+          0.8196,
+          1
+        ],
+        "size": 25,
+        "string": "Prophets",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        884,
+        70,
+        320,
+        30
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "0ebf86a7-a2f8-5be0-9d7f-1bf050f667cb",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.8235,
+          0.2314,
+          0.1647,
+          1
+        ],
+        "size": 25,
+        "string": "Gospels and Acts",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        884,
+        282,
+        320,
+        30
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "add5c053-bb4f-5328-aeca-ee6da1fa9abd",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.8235,
+          0.2314,
+          0.1647,
+          1
+        ],
+        "size": 25,
+        "string": "Letters",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        884,
+        494,
+        320,
+        30
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f87a4da1-4cb4-54e9-ac51-634ee1baa515",
+      "order": "7V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.8235,
+          0.2314,
+          0.1647,
+          1
+        ],
+        "size": 25,
+        "string": "Revelation",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        500,
+        244,
+        280,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "c368a6dd-78b7-5931-93fd-3a3f00daeed3",
+      "order": "8V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 28,
+        "string": "The passage",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

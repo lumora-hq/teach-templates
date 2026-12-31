@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "ec425e24-4a36-5c76-91a7-2fbf6716c722",
+  "pages": [
+    {
+      "id": "86ef3cf3-c31b-506f-b32f-e4faac316746",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Cross-References",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,175 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "9df17674-27e0-51b5-abd5-4c9421b9c98e",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "7f61422547c11e5d3393c00fcd95195d4d053ab786fd9ceceed656d7dc7199fd.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        52,
+        240,
+        196,
+        33
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "edf6ed0e-76c1-5ae5-975b-ff8725bcd2e8",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 27,
+        "string": "Creation",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        248,
+        240,
+        196,
+        33
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "5ee9a026-7e77-5cec-b67d-4e354f57c5a5",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 27,
+        "string": "Fall",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        444,
+        240,
+        196,
+        33
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f19b787d-c48e-5615-97a5-0a1591bcb50f",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 27,
+        "string": "Promise",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        640,
+        240,
+        196,
+        33
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "23173157-234d-5b63-9400-707fcee87b2e",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 27,
+        "string": "Jesus",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        836,
+        240,
+        196,
+        33
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "ab24d64f-200b-5be8-b390-f37ce95fc11a",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 27,
+        "string": "Church",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        1032,
+        240,
+        196,
+        33
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "07463ab9-49b1-50a2-931f-d57db019d071",
+      "order": "7V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 27,
+        "string": "New creation",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

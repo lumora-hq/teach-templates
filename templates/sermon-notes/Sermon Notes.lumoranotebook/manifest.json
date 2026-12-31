@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "11cf73fa-cd9a-5c6d-9d8e-fe838dbeb176",
+  "pages": [
+    {
+      "id": "b745c7ca-58f1-5ecf-99ff-34db5bd2a2ce",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Sermon Notes",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

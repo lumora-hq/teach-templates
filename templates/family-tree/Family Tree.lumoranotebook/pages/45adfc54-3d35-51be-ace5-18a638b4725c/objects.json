@@ -1,0 +1,25 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "d4f8a733-05c2-5d4a-b16b-2714bc1115f0",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "2de59eb4a3871b9829b3781a3b3dfb318beba1e49fd23589ad4142cc3a4b1f43.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    }
+  ],
+  "removedObjects": []
+}

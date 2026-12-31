@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "17b0ac5b-3aa4-5266-9902-8764567ca197",
+  "pages": [
+    {
+      "id": "0737ea2e-677e-586d-a20b-a1560cce3435",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Four Pictures",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,125 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "253c8388-0e97-5670-a397-1ad3ebf91676",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "163a2a26a2a929a1975eb99056a7b6083f54416355bad18685ce016712f70696.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        56,
+        48,
+        440,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "cae3b6da-3c77-5daa-bc07-50b5122fd607",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "The passage",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        692,
+        59,
+        532,
+        39
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "66792a27-b432-56c9-9fe4-9903ceff64f5",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1137,
+          0.3725,
+          0.8196,
+          1
+        ],
+        "size": 32,
+        "string": "What does it say?",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        692,
+        275,
+        532,
+        39
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "ef529ec0-4583-544b-8ca4-757d46e73cda",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.8235,
+          0.2314,
+          0.1647,
+          1
+        ],
+        "size": 32,
+        "string": "What does it mean?",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        692,
+        491,
+        532,
+        39
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "5c3bd073-d5c6-59bd-b234-91729d687ebe",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 32,
+        "string": "What will I do?",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

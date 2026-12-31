@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "880a9f20-7fd2-5bd0-9d94-b254fcf1c574",
+  "pages": [
+    {
+      "id": "87146c6a-20be-50de-8d3c-018364f6ca3d",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Group Night",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

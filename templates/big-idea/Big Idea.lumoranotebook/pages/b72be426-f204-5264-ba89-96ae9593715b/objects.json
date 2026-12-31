@@ -1,0 +1,125 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f65c5599-849a-552e-b978-19253e8b1af7",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "9764ce7fe94d0339fdeee24756b87b18b6b17ce5bab2935bf9823537fb0b60e5.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        96,
+        80,
+        500,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "869a00bd-98f7-5bd3-a6f8-123a36c5de83",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 30,
+        "string": "The big idea",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        422,
+        358,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "78edd404-3bf6-5900-82e8-903d655993c1",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 28,
+        "string": "Why it is true",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        461,
+        422,
+        358,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "6c82562a-91fd-5613-a89f-f452d044e224",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 28,
+        "string": "Why it matters",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        858,
+        422,
+        358,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "732f1301-1b6d-5a3b-b4ca-f1580355af04",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 28,
+        "string": "What to do now",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

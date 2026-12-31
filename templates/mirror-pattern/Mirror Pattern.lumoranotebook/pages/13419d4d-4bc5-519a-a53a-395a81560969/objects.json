@@ -1,0 +1,200 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "2ca9affe-39bb-55c7-b05a-5352fa6fabb3",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "aa16418fae14123202e3545664e2062fb24b56403a5bc0514d859c87a9924c37.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        56,
+        62,
+        72,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "e59e82f4-1e53-530e-932a-7a32e00a4a41",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "A",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        148,
+        152,
+        72,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "0de781bc-2dd6-5cf7-8773-b10df47718a2",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "B",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        240,
+        242,
+        72,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "9f4320bb-9d3e-59e5-87c7-25e83f90d10a",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "C",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        332,
+        332,
+        84,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "ade74a7c-560b-5669-bf1a-09b6c39b4a99",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "X",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        240,
+        422,
+        72,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "6529bdcf-cb4b-529d-8870-c989e032baf4",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "C′",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        148,
+        512,
+        72,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "4692e77b-e48b-573e-9508-39097c68641d",
+      "order": "7V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "B′",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        56,
+        602,
+        72,
+        44
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f96c329c-21ec-54f9-98c4-c6610ee84588",
+      "order": "8V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 36,
+        "string": "A′",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "8efa1457-dab4-5830-8742-f8350cca02cb",
+  "pages": [
+    {
+      "id": "f1ddd5dd-fb60-57fe-9022-f06023afe73e",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Verse Study",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

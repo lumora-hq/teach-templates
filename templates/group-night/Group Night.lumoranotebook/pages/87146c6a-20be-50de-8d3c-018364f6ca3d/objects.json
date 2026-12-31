@@ -1,0 +1,225 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "c0829945-d97b-5843-a4a0-ad7699939b43",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "734867792b96e5ecb339069b784be1e0256f4b7ae63da710bd6b0ada3ac23602.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        78,
+        70,
+        192,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "d742f98c-4ac9-521e-87ed-aba09676ffb1",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "Welcome",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        146,
+        178,
+        60,
+        27
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "0d892e2f-ec67-5060-8a03-325fe3e12887",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 22,
+        "string": "min",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        326,
+        70,
+        252,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "5c0f8950-dd19-5527-93be-bce446be6008",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "Read",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        394,
+        178,
+        60,
+        27
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "04644841-537f-581e-a1a7-aaa84dcf76d4",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 22,
+        "string": "min",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        634,
+        70,
+        324,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "a13edf12-c64f-5a3a-a765-57e0260c46d1",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "Talk",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        702,
+        178,
+        60,
+        27
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "a7f78ab4-26e6-51ac-8da6-4dfdb97d4928",
+      "order": "7V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 22,
+        "string": "min",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        1014,
+        70,
+        192,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "8827107b-a5c5-598b-80bf-ed81ef525190",
+      "order": "8V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "Pray",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        1082,
+        178,
+        60,
+        27
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "6004bbfb-eae0-5735-a76c-e332eba300d6",
+      "order": "9V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 22,
+        "string": "min",
+        "weight": "semibold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

@@ -1,0 +1,150 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "47f008ce-1663-561b-b87a-44cfcc7c1f0e",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "90a9bcf0866eafbdb61aa89907551869cfafac369586d11bd001e3818f0ab84f.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        472,
+        220,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "dd01570e-6e1d-54b6-971f-ecaff81e9ec7",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 28,
+        "string": "The start",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        294,
+        472,
+        220,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f2a1401e-7c6e-5a21-b5d2-b3ba75df3df5",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 28,
+        "string": "The trouble",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        524,
+        472,
+        220,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "2cbb5024-15e9-524c-ab9a-b65f07f7ee56",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 28,
+        "string": "The crisis",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        754,
+        472,
+        220,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "62f085a4-7d6f-5822-a0ec-2eac58328e9c",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 28,
+        "string": "The turn",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        984,
+        472,
+        220,
+        34
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "136358b7-d4ad-5c95-95c7-c06cfcb0bd3a",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.949,
+          0.9529,
+          0.9608,
+          1
+        ],
+        "size": 28,
+        "string": "The end",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

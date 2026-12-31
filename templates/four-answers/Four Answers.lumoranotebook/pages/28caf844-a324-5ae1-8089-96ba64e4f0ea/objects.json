@@ -1,0 +1,150 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f7b3e8ff-dd89-5fc4-bfa7-584a98adb8f1",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "84d8f208abc22f0d623f3efe4b1f36cceda685a98447a11319cfaaef98826b1b.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        44,
+        400,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "ebe0afe5-542c-50fd-978c-e41c3bee1ba6",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          1.0,
+          0.8235,
+          0.2353,
+          1
+        ],
+        "size": 30,
+        "string": "Question",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        345,
+        120,
+        89
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "7c0f2f8b-04ba-5423-9543-dc7d206e42fd",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.0706,
+          0.0784,
+          0.0902,
+          1
+        ],
+        "size": 74,
+        "string": "A",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        652,
+        345,
+        120,
+        89
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "c185e924-f680-51e1-859f-bfcabbe4f694",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.0706,
+          0.0784,
+          0.0902,
+          1
+        ],
+        "size": 74,
+        "string": "B",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        64,
+        531,
+        120,
+        89
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "84bf941d-775d-5fd9-b59e-675f62fb90a4",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.0706,
+          0.0784,
+          0.0902,
+          1
+        ],
+        "size": 74,
+        "string": "C",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        652,
+        531,
+        120,
+        89
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "fedb7613-d1b8-584c-bcce-a736b0d764cf",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.0706,
+          0.0784,
+          0.0902,
+          1
+        ],
+        "size": 74,
+        "string": "D",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "e23baee8-7c15-5114-b2b6-00241113c6a6",
+  "pages": [
+    {
+      "id": "ae66c294-b415-56ad-9d93-40b96a18ba8f",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "A Journey",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

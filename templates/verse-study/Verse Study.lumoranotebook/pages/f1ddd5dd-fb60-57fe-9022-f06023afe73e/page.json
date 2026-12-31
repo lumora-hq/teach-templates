@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "paper": {
+    "background": [
+      1.0,
+      1.0,
+      1.0,
+      1
+    ],
+    "line": [
+      0.7804,
+      0.8,
+      0.8392,
+      1
+    ],
+    "pattern": "blank",
+    "spacing": 32
+  },
+  "paperModified": "2026-12-30T00:00:00.000Z",
+  "size": {
+    "height": 720,
+    "width": 1280
+  },
+  "sizeModified": "2026-12-30T00:00:00.000Z"
+}

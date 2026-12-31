@@ -1,0 +1,150 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        595,
+        842
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "cecb1da1-ebd0-54a1-9f4b-dcff637fab48",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "a2f348b8c8a7693ad7378e379ee1877445904e91e69b8b4d4e831bad9be06101.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        40,
+        32,
+        330,
+        36
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "fdf54806-feeb-5077-8331-db2d687dd8d5",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 30,
+        "string": "Sermon notes",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        40,
+        88,
+        70,
+        16
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "6bc22e10-824b-5644-b357-a30619281acd",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 13,
+        "string": "Title",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        40,
+        128,
+        70,
+        16
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "cd7dbbbb-e193-5ac1-811c-3c9752d705f8",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 13,
+        "string": "Passage",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        350,
+        128,
+        70,
+        16
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "d3656865-1033-56c3-9434-9e12839c8a35",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 13,
+        "string": "Date",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        58,
+        676,
+        460,
+        20
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "5209c887-b240-5566-93e7-965d4a67bbe2",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 16,
+        "string": "One thing I will do this week",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

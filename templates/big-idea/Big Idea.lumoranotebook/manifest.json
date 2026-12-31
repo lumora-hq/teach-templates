@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "7234f1ab-9301-556e-9c08-7f9cc035aea1",
+  "pages": [
+    {
+      "id": "b72be426-f204-5264-ba89-96ae9593715b",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Big Idea",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,125 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "79f11576-d561-5679-a03c-10b1301856ab",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "81d1f913214d60aa0a451dea128ec1315dd53924d765becb7db03ba4f8817374.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        44,
+        41,
+        66,
+        48
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "b3b988d3-eadd-5525-9f4a-d7a051143286",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 40,
+        "string": "1",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        648,
+        41,
+        66,
+        48
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "6d6acb07-4f64-56c1-bd48-ba7fc470dd1a",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 40,
+        "string": "2",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        44,
+        375,
+        66,
+        48
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "77a560c9-7351-5a96-ac20-1728c1bb8f69",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 40,
+        "string": "3",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        648,
+        375,
+        66,
+        48
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "85fe7790-b36a-5c8c-81e9-7bb6e8feb9ce",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          1.0,
+          1.0,
+          1.0,
+          1
+        ],
+        "size": 40,
+        "string": "4",
+        "weight": "bold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

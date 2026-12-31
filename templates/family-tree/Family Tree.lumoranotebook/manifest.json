@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "ccdd153c-d2f4-52b0-b294-0646a2ac4319",
+  "pages": [
+    {
+      "id": "45adfc54-3d35-51be-ace5-18a638b4725c",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Family Tree",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

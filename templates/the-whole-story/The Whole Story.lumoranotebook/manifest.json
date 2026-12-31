@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "6830351e-f855-5029-8d41-9772087367b4",
+  "pages": [
+    {
+      "id": "db1401da-7a4b-5e95-9cba-c54cfc19eb13",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "The Whole Story",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

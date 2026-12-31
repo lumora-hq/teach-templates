@@ -1,0 +1,150 @@
+{
+  "formatVersion": 2,
+  "modified": "2026-12-30T00:00:00.000Z",
+  "objects": [
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "fb7702bc-4c2f-5ea6-97a7-a6412ff406e2",
+      "order": "1V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "picture": {
+        "asset": "66986ea938e2e0675462ea9e82be72aecb12b6df653c127440c026674e3d70eb.pdf",
+        "fit": "fill",
+        "pdfPage": 1
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        48,
+        40,
+        380,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "073cd014-f988-581c-9be1-eb0dfa3622e1",
+      "order": "2V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "Their world",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        852,
+        40,
+        380,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "429a268d-118f-52ae-8d69-4b6032e7f174",
+      "order": "3V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "trailing",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 34,
+        "string": "Our world",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        450,
+        40,
+        380,
+        41
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "89cce650-5443-5735-b02a-3423be2e2968",
+      "order": "4V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "center",
+        "color": [
+          0.1137,
+          0.3725,
+          0.8196,
+          1
+        ],
+        "size": 34,
+        "string": "What stays true",
+        "weight": "bold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        48,
+        396,
+        380,
+        32
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "fe75c51b-d614-5eb3-ba1d-91b101c1bca0",
+      "order": "5V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 26,
+        "string": "What it meant to them",
+        "weight": "semibold"
+      }
+    },
+    {
+      "contentModified": "2026-12-30T00:00:00.000Z",
+      "frame": [
+        868,
+        396,
+        364,
+        32
+      ],
+      "frameModified": "2026-12-30T00:00:00.000Z",
+      "id": "f262ff3d-5e9d-564a-b243-7d5c9dffb4a5",
+      "order": "6V",
+      "orderModified": "2026-12-30T00:00:00.000Z",
+      "text": {
+        "alignment": "leading",
+        "color": [
+          0.1098,
+          0.1294,
+          0.149,
+          1
+        ],
+        "size": 26,
+        "string": "What it means for us",
+        "weight": "semibold"
+      }
+    }
+  ],
+  "removedObjects": []
+}

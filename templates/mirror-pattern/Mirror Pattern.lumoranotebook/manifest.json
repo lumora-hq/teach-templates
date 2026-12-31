@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "8c8ed84e-b540-5063-96dc-43a4fc613453",
+  "pages": [
+    {
+      "id": "13419d4d-4bc5-519a-a53a-395a81560969",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Mirror Pattern",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

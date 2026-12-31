@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "1641489f-7b30-55a0-b736-e7602fc6faa7",
+  "pages": [
+    {
+      "id": "f06d655f-a117-5ce0-9c92-5f4ec3cb671a",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Word Study",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "b6634140-b470-5acb-9ae8-a2f2f221d7d2",
+  "pages": [
+    {
+      "id": "28caf844-a324-5ae1-8089-96ba64e4f0ea",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Four Answers",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}

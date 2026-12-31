@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-30T00:00:00.000Z",
+  "format": "xyz.lumorahq.teach.notebook",
+  "formatVersion": 2,
+  "id": "3997dafd-6cd8-5a26-8d7a-ae63270bb5ce",
+  "pages": [
+    {
+      "id": "09389622-e9f5-580b-a9b0-d4f86a080dbb",
+      "order": "V",
+      "orderModified": "2026-12-30T00:00:00.000Z"
+    }
+  ],
+  "removedPages": [],
+  "title": "Story Arc",
+  "titleModified": "2026-12-30T00:00:00.000Z"
+}
