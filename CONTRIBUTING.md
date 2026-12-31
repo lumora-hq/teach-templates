@@ -46,3 +46,8 @@ work in front of a room.
 
 We may change a template a little so that it matches the others, or say no to one that is close to one
 we have.
+
+## After it is accepted
+
+It is in this repository at once, and in Teach later: templates are gathered into a
+[catalogue](PUBLISHING.md) that we try out and put live by hand.

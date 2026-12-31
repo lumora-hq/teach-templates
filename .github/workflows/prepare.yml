@@ -1,0 +1,45 @@
+# Step 1 of publishing: makes a numbered catalogue from main, as a draft for a person to look at.
+# Nothing here reaches Teach. See PUBLISHING.md.
+name: Prepare a catalogue
+on:
+  workflow_dispatch:
+    inputs:
+      hold:
+        description: Templates to hold back, by folder name (they stay as they are live)
+        default: ""
+      remove:
+        description: Live templates to take away, by folder name
+        default: ""
+permissions:
+  contents: write
+concurrency: catalogue
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      HOLD: ${{ inputs.hold }}
+      REMOVE: ${{ inputs.remove }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 tools/check.py
+      - run: python3 -m unittest discover -s tools
+      - run: tools/live.sh
+      - name: Make the draft
+        run: |
+          releases="$(gh api --paginate "repos/$GH_REPO/releases" --jq '.[]|select(.tag_name|test("^catalogue-[0-9]+$"))|"\(.tag_name) \(.draft)"')"
+          if waiting="$(echo "$releases" | grep ' true$')"; then
+            echo "A draft is waiting already: ${waiting% true}. Put it live, or delete it first." >&2; exit 1
+          fi
+          last="$(echo "$releases" | sed -n 's/^catalogue-\([0-9]*\) .*/\1/p' | sort -n | tail -1)"
+          number=$(( ${last:-0} + 1 ))
+          set -- --number "$number" --commit "$GITHUB_SHA" --out catalogue --notes notes.md --hold "$HOLD" --remove "$REMOVE"
+          [ ! -d live ] || set -- "$@" --live live
+          python3 tools/release.py prepare "$@"
+          gh release create "catalogue-$number" catalogue/* --draft --target "$GITHUB_SHA" \
+            --title "Catalogue $number" --notes-file notes.md
+          { echo "Catalogue $number is a draft. Look at it under Releases, then run **Put a catalogue live** with $number."; echo; cat notes.md; } >> "$GITHUB_STEP_SUMMARY"

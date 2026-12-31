@@ -3,3 +3,8 @@ __pycache__/
 .build/
 Package.resolved
 .DS_Store
+catalogue/
+live/
+live.json
+site/
+notes.md

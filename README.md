@@ -78,13 +78,14 @@ templates/<id>/
   <Name>.lumoranotebook/     the template itself, as Teach saves it
 tools/
   check.py                   checks every template
-  build.py                   makes the gallery above, and dist/ with the zips and index.json
+  build.py                   makes the gallery above, and the zips
+  release.py                 makes and checks a catalogue, the set of templates Teach is given
   drawing/                   draws the first fifteen
   render/                    makes their previews with Teach's own code
 ```
 
-`dist/index.json` lists every template with its zip's size and SHA-256, for Teach and the website to
-read. It is made on each merge and is not kept in Git.
+What is here is not what Teach is given. That is a numbered catalogue, which a person puts live:
+[How templates are published](PUBLISHING.md).
 
 ## License
 

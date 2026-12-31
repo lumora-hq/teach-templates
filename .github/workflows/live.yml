@@ -1,0 +1,65 @@
+# Step 2 of publishing, and the only thing that changes what Teach is given: puts one numbered
+# catalogue online. Give an older number to go back. See PUBLISHING.md.
+name: Put a catalogue live
+on:
+  workflow_dispatch:
+    inputs:
+      number:
+        description: The catalogue's number
+        required: true
+permissions:
+  contents: read
+concurrency: catalogue
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      # A draft can be read only by someone who may write.
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NUMBER: ${{ inputs.number }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Check the catalogue
+        run: |
+          case "$NUMBER" in ''|0*|*[!0-9]*) echo "Give a number, such as 4." >&2; exit 1 ;; esac
+          gh release download "catalogue-$NUMBER" --dir catalogue
+          set -- catalogue --number "$NUMBER"
+          # One that was live before was checked then.
+          [ "$(gh release view "catalogue-$NUMBER" --json isDraft --jq .isDraft)" = true ] || set -- "$@" --published
+          python3 tools/release.py verify "$@"
+      - run: tools/live.sh
+      - name: Lay out the site
+        run: |
+          set -- catalogue --out site
+          [ ! -d live ] || set -- "$@" --live live
+          python3 tools/release.py site "$@"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  live:
+    needs: check
+    runs-on: ubuntu-latest
+    # Whoever this environment names must approve before anything goes online.
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}index.json
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      # First, so that what is live is always a release that can be fetched again.
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ inputs.number }}
+        run: gh release edit "catalogue-$NUMBER" --draft=false --latest
+      - id: deployment
+        uses: actions/deploy-pages@v4
